@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Al-Qur'an</title>
+  <link rel="stylesheet" href="../index.css" />
+</head>
+
+<body>
+  <!-- Tombol Back to Top -->
+  <button id="backToTop" title="Kembali ke atas">⬆</button>
+
+  <!-- Progress Bar -->
+  <div id="progress-container">
+    <div id="progress-bar"></div>
+    <span id="progress-text">0%</span>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container">
+      <div class="logo-title">
+        <img src="../img/al-quran-removebg-preview.png" alt="Logo My Qur'an" class="logo" />
+        <span class="judul-utama">My Qur'an</span>
+      </div>
+      <nav>
+        <a href="../index.html">Beranda</a>
+        <a href="quran.html" class="active">Al-Qur'an</a>
+        <a href="../doa-doa/doa.html">Doa-doa</a>
+        <a href="../about/about.html">Tentang</a>
+        <!-- Link ke Favorit -->
+        <a href="favorit.html" class="favorit-link">❤️ Favorit</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="quran-section">
+    <h1>Daftar Surah Al-Qur'an</h1>
+    <!-- ✅ Quote Islami -->
+    <p id="quote-islamic" class="quote"></p>
+
+    <!-- Tombol Mode Baca Fokus & Kembali -->
+    <div style="margin-bottom: 20px; text-align: center;">
+      <button id="focus-mode-btn" class="focus-btn">🕮 Mode Baca</button>
+      <button id="exit-focus-btn" class="exit-focus-btn" style="display: none;">🔙 Kembali Normal</button>
+    </div>
+
+    <!-- Dropdown Pilih Surah -->
+    <div class="surah-dropdown">
+      <select id="surah-select">
+        <option value="">-- Pilih Surah --</option>
+      </select>
+    </div>
+
+    <!-- Judul Surah yang Dipilih -->
+    <div id="selected-surah-title"></div>
+    <div id="selected-ayat-list"></div>
+
+    <!-- Daftar Semua Surah -->
+    <div id="surah-list" class="surah-list">
+      <!-- Kartu surah dan tombol favorit akan ditambahkan oleh quran.js -->
+    </div>
+  </main>
+
+  <!-- Modal untuk ayat -->
+  <div id="ayatModal" class="modal">
+    <div class="modal-content">
+      <span class="close-button">&times;</span>
+      <div id="modal-judul-surah"></div>
+      <div id="modal-ayat-list"></div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h4>My Qur'an</h4>
+        <p>Akses Al-Qur’an dan Doa Harian secara mudah & online.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2025 Putri Ayu Nasution
+    </div>
+  </footer>
+
+  <!-- Script utama -->
+  <script src="quran.js"></script>
+</body>
+</html>

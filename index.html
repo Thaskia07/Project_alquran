@@ -1,0 +1,111 @@
+<!-- 
+  File: index.html
+  Deskripsi: Halaman utama Website Religius "My Qur'an"
+  Fitur: Navigasi ke halaman Al-Qur'an, Doa, About, tema siang/malam, video latar, dan footer informatif
+-->
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <!-- Pengaturan karakter dan responsive design -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <!-- Judul halaman di tab browser -->
+  <title>My Qur'an | Website Religius</title>
+
+  <!-- Menghubungkan file CSS utama -->
+  <link rel="stylesheet" href="index.css" />
+
+  <!-- Menyertakan Google Font untuk emoji (seperti 🌞🌚) -->
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Color+Emoji&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- Bagian header: logo, judul, navigasi, dan tombol mode siang/malam -->
+  <header class="header">
+    <div class="container">
+      <div class="logo-title">
+        <!-- Logo gambar Al-Qur'an -->
+        <img src="img/al-quran-removebg-preview.png" alt="Logo My Qur'an" class="logo" />
+        <!-- Judul utama website -->
+        <h1 class="judul-utama">My Qur'an</h1>
+      </div>
+
+      <!-- Navigasi utama ke halaman lain -->
+      <nav>
+        <a href="al-quran/quran.html">Al-Qur'an</a>
+        <a href="doa-doa/doa.html">Doa-Doa</a>
+        <a href="about/about.html">About</a>
+      </nav>
+
+      <!-- Tombol toggle untuk mengubah mode tema (🌞 siang / 🌚 malam) -->
+      <button id="toggle-theme" class="theme-toggle" aria-label="Toggle Theme">🌞</button>
+    </div>
+
+    <!-- Loader (animasi loading jika diperlukan) -->
+    <div id="loader-wrapper">
+      <div class="loader"></div>
+    </div>
+  </header>
+
+  <!-- Bagian video latar belakang (video YouTube autoplay & mute) -->
+  <div class="video-background">
+    <div class="video-foreground">
+      <iframe 
+        src="https://www.youtube.com/embed/0nvnS_YoUnM?autoplay=1&mute=1&loop=1&playlist=0nvnS_YoUnM&controls=0&showinfo=0&modestbranding=1"
+        frameborder="0"
+        allow="autoplay; fullscreen"
+        allowfullscreen>
+      </iframe>
+    </div>
+  </div>
+
+  <!-- Konten utama yang tampil di atas video -->
+  <main class="main-content">
+    <h2>Selamat Datang di My Qur'an</h2>
+    <p>Website religi untuk belajar Al-Qur'an dan Doa Harian</p>
+  </main>
+
+  <!-- Bagian footer: informasi tentang website, kontak, dan sosial media -->
+  <footer class="footer">
+    <div class="footer-container">
+      
+      <!-- Deskripsi singkat website -->
+      <div class="footer-section">
+        <h3>My Qur'an</h3>
+        <p>Menyebarkan cahaya Al-Qur'an ke seluruh dunia.</p>
+      </div>
+
+        <!-- Link informasi penting -->
+        <div class="footer-section">
+          <h4>Informasi</h4>
+          <ul>
+            <li><a href="about/about.html">Tentang Kami</a></li>
+            <li><a href="#">Kontak</a></li>
+            <li><a href="#">Donasi</a></li>
+          </ul>
+        </div>
+
+      <!-- Link sosial media -->
+      <div class="footer-section">
+        <h4>Sosial Media</h4>
+        <ul>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">YouTube</a></li>
+          <li><a href="#">TikTok</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Hak cipta bagian bawah -->
+    <div class="footer-bottom">
+      <p>&copy; 2025 My Qur'an. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Menyisipkan file JavaScript eksternal untuk fitur interaktif -->
+  <script src="index.js" defer></script>
+</body>
+</html>

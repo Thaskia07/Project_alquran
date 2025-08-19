@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Doa Harian</title>
+  <link rel="stylesheet" href="../index.css" />
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container">
+      <div class="logo-title">
+        <img src="../img/al-quran-removebg-preview.png" alt="Logo My Qur'an" class="logo" />
+        <span class="judul-utama">My Qur'an</span>
+      </div>
+      <nav>
+        <a href="../index.html">Beranda</a>
+        <a href="../al-quran/quran.html">Al-Qur'an</a>
+        <a href="../about/about.html">Tentang</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main class="doa-section">
+    <h1>Doa-doa Harian</h1>
+
+    <!-- Search Bar -->
+    <div class="search-box">
+      <input type="text" id="searchDoa" placeholder="Cari doa..." />
+    </div>
+
+    <!-- Daftar Doa -->
+    <div class="doa-list" id="doa-container"></div>
+  </main>
+
+  <!-- Tombol Back to Top -->
+  <button id="backToTop" title="Kembali ke atas">⬆</button>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h4>My Qur'an</h4>
+        <p>Belajar Al-Qur'an & Doa Harian dengan mudah.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2025 Putri Ayu Nasution
+    </div>
+  </footer>
+
+  <script src="doa.js"></script>
+
+  <script>
+    // Back to Top Button
+    const backToTopBtn = document.getElementById("backToTop");
+
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > 300) {
+        backToTopBtn.style.display = "block";
+      } else {
+        backToTopBtn.style.display = "none";
+      }
+    });
+
+    backToTopBtn.addEventListener("click", () => {
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+    });
+  </script>
+</body>
+</html>

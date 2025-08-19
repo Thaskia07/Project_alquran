@@ -1,0 +1,137 @@
+<!-- <!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Form Saran</title>
+  <link rel="stylesheet" href="index.css" />
+  <style>
+    form {
+      max-width: 500px;
+      margin: auto;
+      background: #fdfdfd;
+      padding: 2rem;
+      border-radius: 16px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+    }
+
+    form:hover {
+      transform: scale(1.01);
+    }
+
+    label {
+      display: block;
+      margin-top: 1rem;
+      font-weight: bold;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 0.6rem;
+      margin-top: 0.3rem;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 1rem;
+      transition: border-color 0.2s;
+    }
+
+    input:focus, textarea:focus {
+      outline: none;
+      border-color: #2b8a3e;
+    }
+
+    button {
+      margin-top: 1.5rem;
+      background-color: #2b8a3e;
+      color: white;
+      padding: 0.7rem 1.5rem;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #237430;
+    }
+
+    .alert {
+      text-align: center;
+      background-color: #d4edda;
+      color: #155724;
+      padding: 1rem;
+      border: 1px solid #c3e6cb;
+      border-radius: 10px;
+      margin-bottom: 1rem;
+      display: none;
+      animation: fadeIn 0.7s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.95); }
+      to { opacity: 1; transform: scale(1); }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="logo-title">
+        <img src="img/al-quran-removebg-preview.png" alt="Logo My Qur'an" class="logo" />
+        <h1 class="judul-utama">My Qur'an</h1>
+      </div>
+      <nav>
+        <a href="index.html">Beranda</a>
+        <a href="al-quran/quran.html">Al-Qur'an</a>
+        <a href="doa-doa/doa.html">Doa-Doa</a>
+        <a href="about/about.html">About</a>
+        <a href="form.html">Form</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="doa-section">
+    <h1 style="text-align: center;">Formulir Saran</h1>
+
+    <div class="alert" id="alertSuccess"> Terima kasih atas sarannya!</div>
+
+    <form id="formSaran" action="https://formsubmit.co/putriayunst11@gmail.com" method="POST">
+      <input type="hidden" name="_captcha" value="false" />
+      <input type="hidden" name="_next" value="https://myquran.com/form.html?success=true" />
+
+      <label for="nama">Nama:</label>
+      <input type="text" id="nama" name="nama" required />
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required />
+
+      <label for="pesan">Pesan:</label>
+      <textarea id="pesan" name="pesan" rows="4" required></textarea>
+
+      <button type="submit">Kirim</button>
+    </form>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h4>My Qur'an</h4>
+        <p>Belajar Al-Qur'an & Doa Harian dengan mudah.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2025 Putri Ayu Nasution
+    </div>
+  </footer>
+
+  <script>
+    //  Tampilkan notifikasi jika URL mengandung success
+    const urlParams = new URLSearchParams(window.location.search);
+    if (urlParams.get("success") === "true") {
+      const alertBox = document.getElementById("alertSuccess");
+      if (alertBox) alertBox.style.display = "block";
+    }
+  </script>
+</body>
+</html> -->
